@@ -14,7 +14,7 @@ I will be posting updates frequently on this forum
 thread: [Epic Developer Community](https://forums.unrealengine.com/t/project-elementus-custom-tps-template-w-extra-features/273595)  
 Please give some feedback and feel invited to test the project and help me with this work. : )
 
-## Some implemented features
+## Features
 
 * Gameplay Ability System;
 * Modular Game Features plugins;
@@ -22,4 +22,4 @@ Please give some feedback and feel invited to test the project and help me with 
 * Enhanced Input;
 * Networking/Replication/Multiplayer;
 * Custom plugins;
-* And others.
+* Others.
