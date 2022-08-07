@@ -12,7 +12,7 @@
 * [EOS SDK Handler](https://github.com/lucoiso/UEEOSSDKHandler)
 * [Git Large File Storage](https://git-lfs.github.com/) _(Only if you're cloning this repository)_
 
-## If you're cloning this repository
+## Submodules
 
 All [dependencies](#dependencies) are included as Git Submodules. They will be installed automatically on clone.
 
