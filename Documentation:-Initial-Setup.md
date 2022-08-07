@@ -1,8 +1,8 @@
 ## Installation: Download
-Go to [Release Page](https://github.com/lucoiso/UEProject_Elementus/releases) and download the **ProjectElementus.zip** from the latest released version, unzip in any folder and open the **ProjectElementus.uproject**.
+* Go to [Release Page](https://github.com/lucoiso/UEProject_Elementus/releases) and download the **ProjectElementus.zip** from the latest released version, unzip in any folder and open the **ProjectElementus.uproject**.
 
 ## Installation: Clone
-Type ```git clone https://github.com/lucoiso/UEProject_Elementus.git``` in the CMD *(git bash)* to clone the repository in the current path *(type ```cd PATHNAME``` replacing PATHNAME with the destiny folder to change path)* and open the **ProjectElementus.uproject** when the clone process completes.
+* Type ```git clone https://github.com/lucoiso/UEProject_Elementus.git``` in the CMD *(git bash)* to clone the repository in the current path *(type ```cd PATHNAME``` replacing PATHNAME with the destiny folder to change path)* and open the **ProjectElementus.uproject** when the clone process completes.
 
 ## Dependencies
 
