@@ -23,3 +23,7 @@ Please give some feedback and feel invited to test the project and help me with 
 * Networking/Replication/Multiplayer;
 * Custom plugins;
 * Others.
+
+## Links
+* [Unreal Engine Forum](https://forums.unrealengine.com/t/project-elementus-custom-tps-template-w-extra-features/273595)
+* [Email](mailto:contatolukevboas@gmail.com)  
